@@ -1,0 +1,2686 @@
+{
+  "stops": [
+    {
+      "id": "stop-trichy-central",
+      "name": "Trichy Central Bus Stand",
+      "villageCode": "TCB",
+      "district": "Tiruchirappalli",
+      "lat": 10.7995,
+      "lng": 78.6889,
+      "landmark": "Main Platform Bay 4"
+    },
+    {
+      "id": "stop-kattur",
+      "name": "Kattur",
+      "villageCode": "KTR",
+      "district": "Tiruchirappalli",
+      "lat": 10.7929,
+      "lng": 78.7327,
+      "landmark": "Kattur Bazaar Arch"
+    },
+    {
+      "id": "stop-thiruverumbur",
+      "name": "Thiruverumbur",
+      "villageCode": "TVM",
+      "district": "Tiruchirappalli",
+      "lat": 10.7885,
+      "lng": 78.7712,
+      "landmark": "Erumbeshwarar Temple Road"
+    },
+    {
+      "id": "stop-navalpattu",
+      "name": "Navalpattu",
+      "villageCode": "NVP",
+      "district": "Tiruchirappalli",
+      "lat": 10.7518,
+      "lng": 78.7654,
+      "landmark": "Anna Nagar Bus Shelter"
+    },
+    {
+      "id": "stop-thuvakudi",
+      "name": "Thuvakudi",
+      "villageCode": "THD",
+      "district": "Tiruchirappalli",
+      "lat": 10.7611,
+      "lng": 78.8213,
+      "landmark": "NIT Trichy Main Gate"
+    },
+    {
+      "id": "stop-musiri",
+      "name": "Musiri",
+      "villageCode": "MSR",
+      "district": "Tiruchirappalli",
+      "lat": 10.9504,
+      "lng": 78.4426,
+      "landmark": "Musiri Bus Stand"
+    },
+    {
+      "id": "stop-srirangam",
+      "name": "Srirangam",
+      "villageCode": "SRG",
+      "district": "Tiruchirappalli",
+      "lat": 10.8586,
+      "lng": 78.6897,
+      "landmark": "Raja Gopuram Gate"
+    },
+    {
+      "id": "stop-samayapuram",
+      "name": "Samayapuram",
+      "villageCode": "SMP",
+      "district": "Tiruchirappalli",
+      "lat": 10.9317,
+      "lng": 78.7429,
+      "landmark": "Mariamman Temple 4-Road"
+    },
+    {
+      "id": "stop-manachanallur",
+      "name": "Manachanallur",
+      "villageCode": "MNC",
+      "district": "Tiruchirappalli",
+      "lat": 10.9038,
+      "lng": 78.6989,
+      "landmark": "Town Panchayat Bus Stand"
+    },
+    {
+      "id": "stop-lalgudi",
+      "name": "Lalgudi",
+      "villageCode": "LGD",
+      "district": "Tiruchirappalli",
+      "lat": 10.8758,
+      "lng": 78.8184,
+      "landmark": "Lalgudi Bazaar Stand"
+    },
+    {
+      "id": "stop-kallikudi",
+      "name": "Kallikudi",
+      "villageCode": "KLK",
+      "district": "Tiruchirappalli",
+      "lat": 10.8409,
+      "lng": 78.7444,
+      "landmark": "Kallikudi Milk Depot"
+    },
+    {
+      "id": "stop-nochiayam",
+      "name": "Nochiayam",
+      "villageCode": "NCY",
+      "district": "Tiruchirappalli",
+      "lat": 10.8748,
+      "lng": 78.6594,
+      "landmark": "Kollidam Bridge Approach"
+    },
+    {
+      "id": "stop-gunaseelam",
+      "name": "Gunaseelam",
+      "villageCode": "GNS",
+      "district": "Tiruchirappalli",
+      "lat": 10.9163,
+      "lng": 78.5284,
+      "landmark": "Prasanna Venkatachalapathy Arch"
+    },
+    {
+      "id": "stop-thottiyam",
+      "name": "Thottiyam",
+      "villageCode": "TTH",
+      "district": "Tiruchirappalli",
+      "lat": 10.9859,
+      "lng": 78.3484,
+      "landmark": "Thottiyam Bus Stand"
+    },
+    {
+      "id": "stop-thuraiyur",
+      "name": "Thuraiyur",
+      "villageCode": "TRY",
+      "district": "Tiruchirappalli",
+      "lat": 11.1489,
+      "lng": 78.5964,
+      "landmark": "Thuraiyur Bus Terminal"
+    },
+    {
+      "id": "stop-bhel",
+      "name": "BHEL Township",
+      "villageCode": "BHL",
+      "district": "Tiruchirappalli",
+      "lat": 10.7745,
+      "lng": 78.7955,
+      "landmark": "Kailasapuram Arch"
+    },
+    {
+      "id": "stop-chatram",
+      "name": "Chatram Bus Stand",
+      "villageCode": "CHB",
+      "district": "Tiruchirappalli",
+      "lat": 10.8314,
+      "lng": 78.6936,
+      "landmark": "North City Town & Rural Hub"
+    },
+    {
+      "id": "stop-panjappur",
+      "name": "Panjappur",
+      "villageCode": "PJP",
+      "district": "Tiruchirappalli",
+      "lat": 10.7505,
+      "lng": 78.6481,
+      "landmark": "Integrated Bus Terminus (NH-38)"
+    },
+    {
+      "id": "stop-mannarpuram",
+      "name": "Mannarpuram",
+      "villageCode": "MNP",
+      "district": "Tiruchirappalli",
+      "lat": 10.7906,
+      "lng": 78.6867,
+      "landmark": "Mannarpuram 4-Road Junction"
+    },
+    {
+      "id": "stop-tvs-tollgate",
+      "name": "TVS Tollgate",
+      "villageCode": "TVS",
+      "district": "Tiruchirappalli",
+      "lat": 10.7884,
+      "lng": 78.696,
+      "landmark": "Highway Roundabout"
+    },
+    {
+      "id": "stop-kk-nagar",
+      "name": "K.K. Nagar",
+      "villageCode": "KKN",
+      "district": "Tiruchirappalli",
+      "lat": 10.7625,
+      "lng": 78.6886,
+      "landmark": "K.K. Nagar Bus Terminus"
+    },
+    {
+      "id": "stop-airport",
+      "name": "Trichy Airport",
+      "villageCode": "TRZ",
+      "district": "Tiruchirappalli",
+      "lat": 10.7656,
+      "lng": 78.715,
+      "landmark": "International Terminal Gate"
+    },
+    {
+      "id": "stop-woraiyur",
+      "name": "Woraiyur",
+      "villageCode": "WRY",
+      "district": "Tiruchirappalli",
+      "lat": 10.8308,
+      "lng": 78.6799,
+      "landmark": "Nachiyar Koil / Police Station"
+    },
+    {
+      "id": "stop-thillai-nagar",
+      "name": "Thillai Nagar",
+      "villageCode": "TLN",
+      "district": "Tiruchirappalli",
+      "lat": 10.8131,
+      "lng": 78.6764,
+      "landmark": "10th Cross / Kohinoor"
+    },
+    {
+      "id": "stop-thiruvanaikoil",
+      "name": "Thiruvanaikoil",
+      "villageCode": "TVK",
+      "district": "Tiruchirappalli",
+      "lat": 10.8525,
+      "lng": 78.7064,
+      "landmark": "Jambukeswarar Temple Arch"
+    },
+    {
+      "id": "stop-no1-tollgate",
+      "name": "No. 1 Tollgate",
+      "villageCode": "TLG",
+      "district": "Tiruchirappalli",
+      "lat": 10.8771,
+      "lng": 78.7105,
+      "landmark": "Kollidam North Junction"
+    },
+    {
+      "id": "stop-kallanai",
+      "name": "Kallanai",
+      "villageCode": "KLN",
+      "district": "Tiruchirappalli",
+      "lat": 10.83,
+      "lng": 78.81,
+      "landmark": "Grand Anicut Dam Road"
+    },
+    {
+      "id": "stop-poovalur",
+      "name": "Poovalur",
+      "villageCode": "PVL",
+      "district": "Tiruchirappalli",
+      "lat": 10.8979,
+      "lng": 78.8332,
+      "landmark": "Poovalur High School Stop"
+    },
+    {
+      "id": "stop-pullambadi",
+      "name": "Pullambadi",
+      "villageCode": "PLB",
+      "district": "Tiruchirappalli",
+      "lat": 10.9411,
+      "lng": 78.9082,
+      "landmark": "Pullambadi Bus Stand"
+    },
+    {
+      "id": "stop-irungalur",
+      "name": "Irungalur",
+      "villageCode": "IRG",
+      "district": "Tiruchirappalli",
+      "lat": 10.943,
+      "lng": 78.7617,
+      "landmark": "SRM Medical College Road"
+    },
+    {
+      "id": "stop-siruganur",
+      "name": "Siruganur",
+      "villageCode": "SGN",
+      "district": "Tiruchirappalli",
+      "lat": 11.0147,
+      "lng": 78.7931,
+      "landmark": "NH-38 Junction"
+    },
+    {
+      "id": "stop-pulivalam",
+      "name": "Pulivalam",
+      "villageCode": "PVM",
+      "district": "Tiruchirappalli",
+      "lat": 11.0154,
+      "lng": 78.6354,
+      "landmark": "Pulivalam Main Road"
+    },
+    {
+      "id": "stop-uppiliyapuram",
+      "name": "Uppiliyapuram",
+      "villageCode": "UPL",
+      "district": "Tiruchirappalli",
+      "lat": 11.2635,
+      "lng": 78.5139,
+      "landmark": "Uppiliyapuram Bus Stand"
+    },
+    {
+      "id": "stop-jambunathapuram",
+      "name": "Jambunathapuram",
+      "villageCode": "JBP",
+      "district": "Tiruchirappalli",
+      "lat": 11.0397,
+      "lng": 78.5041,
+      "landmark": "Jambunathapuram Bazaar"
+    },
+    {
+      "id": "stop-thathaiyangarpet",
+      "name": "Thathaiyangarpet",
+      "villageCode": "TTP",
+      "district": "Tiruchirappalli",
+      "lat": 11.1378,
+      "lng": 78.4573,
+      "landmark": "Town Panchayat Stand"
+    },
+    {
+      "id": "stop-kattuputhur",
+      "name": "Kattuputhur",
+      "villageCode": "KPT",
+      "district": "Tiruchirappalli",
+      "lat": 10.9937,
+      "lng": 78.2195,
+      "landmark": "Kattuputhur Bus Terminus"
+    },
+    {
+      "id": "stop-jeeyapuram",
+      "name": "Jeeyapuram",
+      "villageCode": "JYP",
+      "district": "Tiruchirappalli",
+      "lat": 10.844,
+      "lng": 78.605,
+      "landmark": "Jeeyapuram Railway Gate"
+    },
+    {
+      "id": "stop-sirugamani",
+      "name": "Sirugamani",
+      "villageCode": "SGM",
+      "district": "Tiruchirappalli",
+      "lat": 10.8947,
+      "lng": 78.5311,
+      "landmark": "Sirugamani Sugar Mill Stop"
+    },
+    {
+      "id": "stop-pettaivaithalai",
+      "name": "Pettaivaithalai",
+      "villageCode": "PVT",
+      "district": "Tiruchirappalli",
+      "lat": 10.8995,
+      "lng": 78.4929,
+      "landmark": "Pettaivaithalai Bus Stand"
+    },
+    {
+      "id": "stop-kulithalai",
+      "name": "Kulithalai",
+      "villageCode": "KLT",
+      "district": "Karur",
+      "lat": 10.9373,
+      "lng": 78.4212,
+      "landmark": "Kulithalai Town Stand (NH-81)"
+    },
+    {
+      "id": "stop-manapparai",
+      "name": "Manapparai",
+      "villageCode": "MPR",
+      "district": "Tiruchirappalli",
+      "lat": 10.6077,
+      "lng": 78.4258,
+      "landmark": "Manapparai Bus Stand"
+    },
+    {
+      "id": "stop-vaiyampatti",
+      "name": "Vaiyampatti",
+      "villageCode": "VYP",
+      "district": "Tiruchirappalli",
+      "lat": 10.5509,
+      "lng": 78.3039,
+      "landmark": "Vaiyampatti Main Road"
+    },
+    {
+      "id": "stop-marungapuri",
+      "name": "Marungapuri",
+      "villageCode": "MRG",
+      "district": "Tiruchirappalli",
+      "lat": 10.4363,
+      "lng": 78.4109,
+      "landmark": "Marungapuri Taluk Junction"
+    },
+    {
+      "id": "stop-thuvarankurichi",
+      "name": "Thuvarankurichi",
+      "villageCode": "TVR",
+      "district": "Tiruchirappalli",
+      "lat": 10.3758,
+      "lng": 78.3872,
+      "landmark": "Thuvarankurichi Bus Stand"
+    }
+  ],
+  "routes": [
+    {
+      "id": "route-1",
+      "routeNumber": "1",
+      "name": "Srirangam – Central Bus Stand (via Chatram)",
+      "originStopId": "stop-srirangam",
+      "destinationStopId": "stop-trichy-central",
+      "stops": [
+        {
+          "stopId": "stop-srirangam",
+          "order": 0,
+          "distanceFromStartKm": 0,
+          "scheduledOffsetMin": 0
+        },
+        {
+          "stopId": "stop-thiruvanaikoil",
+          "order": 1,
+          "distanceFromStartKm": 2,
+          "scheduledOffsetMin": 6
+        },
+        {
+          "stopId": "stop-chatram",
+          "order": 2,
+          "distanceFromStartKm": 5,
+          "scheduledOffsetMin": 14
+        },
+        {
+          "stopId": "stop-woraiyur",
+          "order": 3,
+          "distanceFromStartKm": 7,
+          "scheduledOffsetMin": 20
+        },
+        {
+          "stopId": "stop-thillai-nagar",
+          "order": 4,
+          "distanceFromStartKm": 9,
+          "scheduledOffsetMin": 26
+        },
+        {
+          "stopId": "stop-trichy-central",
+          "order": 5,
+          "distanceFromStartKm": 12,
+          "scheduledOffsetMin": 34
+        }
+      ],
+      "totalDistanceKm": 12,
+      "estimatedDurationMin": 34,
+      "frequencyMin": 10,
+      "firstDeparture": "05:00",
+      "lastDeparture": "22:30",
+      "busType": "Town",
+      "popular": true,
+      "fareBaseInr": 7,
+      "active": true
+    },
+    {
+      "id": "route-p1",
+      "routeNumber": "P1",
+      "name": "Panjappur – Chatram (via Airport & Central)",
+      "originStopId": "stop-panjappur",
+      "destinationStopId": "stop-chatram",
+      "stops": [
+        {
+          "stopId": "stop-panjappur",
+          "order": 0,
+          "distanceFromStartKm": 0,
+          "scheduledOffsetMin": 0
+        },
+        {
+          "stopId": "stop-kk-nagar",
+          "order": 1,
+          "distanceFromStartKm": 5,
+          "scheduledOffsetMin": 11
+        },
+        {
+          "stopId": "stop-airport",
+          "order": 2,
+          "distanceFromStartKm": 9,
+          "scheduledOffsetMin": 19
+        },
+        {
+          "stopId": "stop-tvs-tollgate",
+          "order": 3,
+          "distanceFromStartKm": 13,
+          "scheduledOffsetMin": 27
+        },
+        {
+          "stopId": "stop-mannarpuram",
+          "order": 4,
+          "distanceFromStartKm": 14,
+          "scheduledOffsetMin": 31
+        },
+        {
+          "stopId": "stop-trichy-central",
+          "order": 5,
+          "distanceFromStartKm": 16,
+          "scheduledOffsetMin": 36
+        },
+        {
+          "stopId": "stop-chatram",
+          "order": 6,
+          "distanceFromStartKm": 20,
+          "scheduledOffsetMin": 48
+        }
+      ],
+      "totalDistanceKm": 20,
+      "estimatedDurationMin": 48,
+      "frequencyMin": 15,
+      "firstDeparture": "05:15",
+      "lastDeparture": "22:15",
+      "busType": "Town",
+      "popular": true,
+      "fareBaseInr": 8,
+      "active": true
+    },
+    {
+      "id": "route-101",
+      "routeNumber": "101",
+      "name": "Trichy Central – Musiri (Cauvery North Bank)",
+      "originStopId": "stop-trichy-central",
+      "destinationStopId": "stop-musiri",
+      "stops": [
+        {
+          "stopId": "stop-trichy-central",
+          "order": 0,
+          "distanceFromStartKm": 0,
+          "scheduledOffsetMin": 0
+        },
+        {
+          "stopId": "stop-chatram",
+          "order": 1,
+          "distanceFromStartKm": 5,
+          "scheduledOffsetMin": 12
+        },
+        {
+          "stopId": "stop-thiruvanaikoil",
+          "order": 2,
+          "distanceFromStartKm": 8,
+          "scheduledOffsetMin": 20
+        },
+        {
+          "stopId": "stop-no1-tollgate",
+          "order": 3,
+          "distanceFromStartKm": 11,
+          "scheduledOffsetMin": 27
+        },
+        {
+          "stopId": "stop-nochiayam",
+          "order": 4,
+          "distanceFromStartKm": 17,
+          "scheduledOffsetMin": 37
+        },
+        {
+          "stopId": "stop-gunaseelam",
+          "order": 5,
+          "distanceFromStartKm": 33,
+          "scheduledOffsetMin": 60
+        },
+        {
+          "stopId": "stop-musiri",
+          "order": 6,
+          "distanceFromStartKm": 44,
+          "scheduledOffsetMin": 78
+        }
+      ],
+      "totalDistanceKm": 44,
+      "estimatedDurationMin": 78,
+      "frequencyMin": 25,
+      "firstDeparture": "05:30",
+      "lastDeparture": "21:30",
+      "busType": "Rural Express",
+      "popular": true,
+      "fareBaseInr": 10,
+      "active": true
+    },
+    {
+      "id": "route-42a",
+      "routeNumber": "42A",
+      "name": "Trichy Central – Thuvakudi (NH-83 Shuttle)",
+      "originStopId": "stop-trichy-central",
+      "destinationStopId": "stop-thuvakudi",
+      "stops": [
+        {
+          "stopId": "stop-trichy-central",
+          "order": 0,
+          "distanceFromStartKm": 0,
+          "scheduledOffsetMin": 0
+        },
+        {
+          "stopId": "stop-mannarpuram",
+          "order": 1,
+          "distanceFromStartKm": 2,
+          "scheduledOffsetMin": 6
+        },
+        {
+          "stopId": "stop-tvs-tollgate",
+          "order": 2,
+          "distanceFromStartKm": 4,
+          "scheduledOffsetMin": 10
+        },
+        {
+          "stopId": "stop-kattur",
+          "order": 3,
+          "distanceFromStartKm": 9,
+          "scheduledOffsetMin": 19
+        },
+        {
+          "stopId": "stop-thiruverumbur",
+          "order": 4,
+          "distanceFromStartKm": 13,
+          "scheduledOffsetMin": 27
+        },
+        {
+          "stopId": "stop-bhel",
+          "order": 5,
+          "distanceFromStartKm": 17,
+          "scheduledOffsetMin": 34
+        },
+        {
+          "stopId": "stop-thuvakudi",
+          "order": 6,
+          "distanceFromStartKm": 21,
+          "scheduledOffsetMin": 42
+        }
+      ],
+      "totalDistanceKm": 21,
+      "estimatedDurationMin": 42,
+      "frequencyMin": 15,
+      "firstDeparture": "05:45",
+      "lastDeparture": "22:00",
+      "busType": "Town",
+      "popular": true,
+      "fareBaseInr": 8,
+      "active": true
+    },
+    {
+      "id": "route-42b",
+      "routeNumber": "42B",
+      "name": "Trichy Central – Navalpattu – Thuvakudi",
+      "originStopId": "stop-trichy-central",
+      "destinationStopId": "stop-thuvakudi",
+      "stops": [
+        {
+          "stopId": "stop-trichy-central",
+          "order": 0,
+          "distanceFromStartKm": 0,
+          "scheduledOffsetMin": 0
+        },
+        {
+          "stopId": "stop-tvs-tollgate",
+          "order": 1,
+          "distanceFromStartKm": 4,
+          "scheduledOffsetMin": 10
+        },
+        {
+          "stopId": "stop-kattur",
+          "order": 2,
+          "distanceFromStartKm": 9,
+          "scheduledOffsetMin": 20
+        },
+        {
+          "stopId": "stop-thiruverumbur",
+          "order": 3,
+          "distanceFromStartKm": 13,
+          "scheduledOffsetMin": 28
+        },
+        {
+          "stopId": "stop-navalpattu",
+          "order": 4,
+          "distanceFromStartKm": 18,
+          "scheduledOffsetMin": 38
+        },
+        {
+          "stopId": "stop-thuvakudi",
+          "order": 5,
+          "distanceFromStartKm": 25,
+          "scheduledOffsetMin": 50
+        }
+      ],
+      "totalDistanceKm": 25,
+      "estimatedDurationMin": 50,
+      "frequencyMin": 30,
+      "firstDeparture": "06:00",
+      "lastDeparture": "21:15",
+      "busType": "Ordinary",
+      "popular": false,
+      "fareBaseInr": 8,
+      "active": true
+    },
+    {
+      "id": "route-208",
+      "routeNumber": "208",
+      "name": "Trichy Central – Thuraiyur (via Samayapuram)",
+      "originStopId": "stop-trichy-central",
+      "destinationStopId": "stop-thuraiyur",
+      "stops": [
+        {
+          "stopId": "stop-trichy-central",
+          "order": 0,
+          "distanceFromStartKm": 0,
+          "scheduledOffsetMin": 0
+        },
+        {
+          "stopId": "stop-chatram",
+          "order": 1,
+          "distanceFromStartKm": 5,
+          "scheduledOffsetMin": 12
+        },
+        {
+          "stopId": "stop-no1-tollgate",
+          "order": 2,
+          "distanceFromStartKm": 11,
+          "scheduledOffsetMin": 24
+        },
+        {
+          "stopId": "stop-samayapuram",
+          "order": 3,
+          "distanceFromStartKm": 18,
+          "scheduledOffsetMin": 36
+        },
+        {
+          "stopId": "stop-manachanallur",
+          "order": 4,
+          "distanceFromStartKm": 28,
+          "scheduledOffsetMin": 50
+        },
+        {
+          "stopId": "stop-pulivalam",
+          "order": 5,
+          "distanceFromStartKm": 41,
+          "scheduledOffsetMin": 68
+        },
+        {
+          "stopId": "stop-thuraiyur",
+          "order": 6,
+          "distanceFromStartKm": 54,
+          "scheduledOffsetMin": 86
+        }
+      ],
+      "totalDistanceKm": 54,
+      "estimatedDurationMin": 86,
+      "frequencyMin": 30,
+      "firstDeparture": "05:45",
+      "lastDeparture": "21:00",
+      "busType": "Limited Stop",
+      "popular": true,
+      "fareBaseInr": 12,
+      "active": true
+    },
+    {
+      "id": "route-212",
+      "routeNumber": "212",
+      "name": "Trichy Central – Uppiliyapuram (via Thuraiyur)",
+      "originStopId": "stop-trichy-central",
+      "destinationStopId": "stop-uppiliyapuram",
+      "stops": [
+        {
+          "stopId": "stop-trichy-central",
+          "order": 0,
+          "distanceFromStartKm": 0,
+          "scheduledOffsetMin": 0
+        },
+        {
+          "stopId": "stop-chatram",
+          "order": 1,
+          "distanceFromStartKm": 5,
+          "scheduledOffsetMin": 12
+        },
+        {
+          "stopId": "stop-no1-tollgate",
+          "order": 2,
+          "distanceFromStartKm": 11,
+          "scheduledOffsetMin": 24
+        },
+        {
+          "stopId": "stop-samayapuram",
+          "order": 3,
+          "distanceFromStartKm": 18,
+          "scheduledOffsetMin": 35
+        },
+        {
+          "stopId": "stop-manachanallur",
+          "order": 4,
+          "distanceFromStartKm": 28,
+          "scheduledOffsetMin": 49
+        },
+        {
+          "stopId": "stop-pulivalam",
+          "order": 5,
+          "distanceFromStartKm": 41,
+          "scheduledOffsetMin": 67
+        },
+        {
+          "stopId": "stop-thuraiyur",
+          "order": 6,
+          "distanceFromStartKm": 54,
+          "scheduledOffsetMin": 85
+        },
+        {
+          "stopId": "stop-uppiliyapuram",
+          "order": 7,
+          "distanceFromStartKm": 72,
+          "scheduledOffsetMin": 112
+        }
+      ],
+      "totalDistanceKm": 72,
+      "estimatedDurationMin": 112,
+      "frequencyMin": 45,
+      "firstDeparture": "05:30",
+      "lastDeparture": "20:30",
+      "busType": "Rural Express",
+      "popular": false,
+      "fareBaseInr": 14,
+      "active": true
+    },
+    {
+      "id": "route-68",
+      "routeNumber": "68",
+      "name": "Trichy Central – Pullambadi (via Kallanai & Lalgudi)",
+      "originStopId": "stop-trichy-central",
+      "destinationStopId": "stop-pullambadi",
+      "stops": [
+        {
+          "stopId": "stop-trichy-central",
+          "order": 0,
+          "distanceFromStartKm": 0,
+          "scheduledOffsetMin": 0
+        },
+        {
+          "stopId": "stop-chatram",
+          "order": 1,
+          "distanceFromStartKm": 5,
+          "scheduledOffsetMin": 12
+        },
+        {
+          "stopId": "stop-thiruvanaikoil",
+          "order": 2,
+          "distanceFromStartKm": 8,
+          "scheduledOffsetMin": 20
+        },
+        {
+          "stopId": "stop-kallanai",
+          "order": 3,
+          "distanceFromStartKm": 19,
+          "scheduledOffsetMin": 38
+        },
+        {
+          "stopId": "stop-lalgudi",
+          "order": 4,
+          "distanceFromStartKm": 31,
+          "scheduledOffsetMin": 58
+        },
+        {
+          "stopId": "stop-poovalur",
+          "order": 5,
+          "distanceFromStartKm": 35,
+          "scheduledOffsetMin": 66
+        },
+        {
+          "stopId": "stop-pullambadi",
+          "order": 6,
+          "distanceFromStartKm": 45,
+          "scheduledOffsetMin": 84
+        }
+      ],
+      "totalDistanceKm": 45,
+      "estimatedDurationMin": 84,
+      "frequencyMin": 30,
+      "firstDeparture": "06:00",
+      "lastDeparture": "20:45",
+      "busType": "Ordinary",
+      "popular": true,
+      "fareBaseInr": 9,
+      "active": true
+    },
+    {
+      "id": "route-68a",
+      "routeNumber": "68A",
+      "name": "Trichy Central – Lalgudi (via Siruganur)",
+      "originStopId": "stop-trichy-central",
+      "destinationStopId": "stop-lalgudi",
+      "stops": [
+        {
+          "stopId": "stop-trichy-central",
+          "order": 0,
+          "distanceFromStartKm": 0,
+          "scheduledOffsetMin": 0
+        },
+        {
+          "stopId": "stop-chatram",
+          "order": 1,
+          "distanceFromStartKm": 5,
+          "scheduledOffsetMin": 12
+        },
+        {
+          "stopId": "stop-no1-tollgate",
+          "order": 2,
+          "distanceFromStartKm": 11,
+          "scheduledOffsetMin": 24
+        },
+        {
+          "stopId": "stop-irungalur",
+          "order": 3,
+          "distanceFromStartKm": 20,
+          "scheduledOffsetMin": 38
+        },
+        {
+          "stopId": "stop-siruganur",
+          "order": 4,
+          "distanceFromStartKm": 29,
+          "scheduledOffsetMin": 52
+        },
+        {
+          "stopId": "stop-pullambadi",
+          "order": 5,
+          "distanceFromStartKm": 44,
+          "scheduledOffsetMin": 74
+        },
+        {
+          "stopId": "stop-lalgudi",
+          "order": 6,
+          "distanceFromStartKm": 58,
+          "scheduledOffsetMin": 95
+        }
+      ],
+      "totalDistanceKm": 58,
+      "estimatedDurationMin": 95,
+      "frequencyMin": 45,
+      "firstDeparture": "06:15",
+      "lastDeparture": "20:15",
+      "busType": "Ordinary",
+      "popular": false,
+      "fareBaseInr": 10,
+      "active": true
+    },
+    {
+      "id": "route-305",
+      "routeNumber": "305",
+      "name": "Trichy Central – Kattuputhur (via Musiri & Thottiyam)",
+      "originStopId": "stop-trichy-central",
+      "destinationStopId": "stop-kattuputhur",
+      "stops": [
+        {
+          "stopId": "stop-trichy-central",
+          "order": 0,
+          "distanceFromStartKm": 0,
+          "scheduledOffsetMin": 0
+        },
+        {
+          "stopId": "stop-chatram",
+          "order": 1,
+          "distanceFromStartKm": 5,
+          "scheduledOffsetMin": 12
+        },
+        {
+          "stopId": "stop-no1-tollgate",
+          "order": 2,
+          "distanceFromStartKm": 11,
+          "scheduledOffsetMin": 24
+        },
+        {
+          "stopId": "stop-nochiayam",
+          "order": 3,
+          "distanceFromStartKm": 17,
+          "scheduledOffsetMin": 35
+        },
+        {
+          "stopId": "stop-gunaseelam",
+          "order": 4,
+          "distanceFromStartKm": 33,
+          "scheduledOffsetMin": 56
+        },
+        {
+          "stopId": "stop-musiri",
+          "order": 5,
+          "distanceFromStartKm": 44,
+          "scheduledOffsetMin": 72
+        },
+        {
+          "stopId": "stop-thottiyam",
+          "order": 6,
+          "distanceFromStartKm": 59,
+          "scheduledOffsetMin": 94
+        },
+        {
+          "stopId": "stop-kattuputhur",
+          "order": 7,
+          "distanceFromStartKm": 75,
+          "scheduledOffsetMin": 118
+        }
+      ],
+      "totalDistanceKm": 75,
+      "estimatedDurationMin": 118,
+      "frequencyMin": 40,
+      "firstDeparture": "05:45",
+      "lastDeparture": "20:00",
+      "busType": "Rural Express",
+      "popular": true,
+      "fareBaseInr": 12,
+      "active": true
+    },
+    {
+      "id": "route-144",
+      "routeNumber": "144",
+      "name": "Trichy Central – Kulithalai (NH-81 Cauvery South)",
+      "originStopId": "stop-trichy-central",
+      "destinationStopId": "stop-kulithalai",
+      "stops": [
+        {
+          "stopId": "stop-trichy-central",
+          "order": 0,
+          "distanceFromStartKm": 0,
+          "scheduledOffsetMin": 0
+        },
+        {
+          "stopId": "stop-chatram",
+          "order": 1,
+          "distanceFromStartKm": 5,
+          "scheduledOffsetMin": 13
+        },
+        {
+          "stopId": "stop-jeeyapuram",
+          "order": 2,
+          "distanceFromStartKm": 15,
+          "scheduledOffsetMin": 29
+        },
+        {
+          "stopId": "stop-sirugamani",
+          "order": 3,
+          "distanceFromStartKm": 23,
+          "scheduledOffsetMin": 42
+        },
+        {
+          "stopId": "stop-pettaivaithalai",
+          "order": 4,
+          "distanceFromStartKm": 31,
+          "scheduledOffsetMin": 54
+        },
+        {
+          "stopId": "stop-kulithalai",
+          "order": 5,
+          "distanceFromStartKm": 48,
+          "scheduledOffsetMin": 78
+        }
+      ],
+      "totalDistanceKm": 48,
+      "estimatedDurationMin": 78,
+      "frequencyMin": 25,
+      "firstDeparture": "05:15",
+      "lastDeparture": "21:45",
+      "busType": "Rural Express",
+      "popular": true,
+      "fareBaseInr": 10,
+      "active": true
+    },
+    {
+      "id": "route-75",
+      "routeNumber": "75",
+      "name": "Trichy Central – Thuvarankurichi (via Manapparai)",
+      "originStopId": "stop-trichy-central",
+      "destinationStopId": "stop-thuvarankurichi",
+      "stops": [
+        {
+          "stopId": "stop-trichy-central",
+          "order": 0,
+          "distanceFromStartKm": 0,
+          "scheduledOffsetMin": 0
+        },
+        {
+          "stopId": "stop-panjappur",
+          "order": 1,
+          "distanceFromStartKm": 7,
+          "scheduledOffsetMin": 14
+        },
+        {
+          "stopId": "stop-manapparai",
+          "order": 2,
+          "distanceFromStartKm": 39,
+          "scheduledOffsetMin": 56
+        },
+        {
+          "stopId": "stop-vaiyampatti",
+          "order": 3,
+          "distanceFromStartKm": 52,
+          "scheduledOffsetMin": 76
+        },
+        {
+          "stopId": "stop-marungapuri",
+          "order": 4,
+          "distanceFromStartKm": 69,
+          "scheduledOffsetMin": 98
+        },
+        {
+          "stopId": "stop-thuvarankurichi",
+          "order": 5,
+          "distanceFromStartKm": 79,
+          "scheduledOffsetMin": 112
+        }
+      ],
+      "totalDistanceKm": 79,
+      "estimatedDurationMin": 112,
+      "frequencyMin": 30,
+      "firstDeparture": "05:00",
+      "lastDeparture": "21:30",
+      "busType": "Limited Stop",
+      "popular": true,
+      "fareBaseInr": 15,
+      "active": true
+    },
+    {
+      "id": "route-308",
+      "routeNumber": "308",
+      "name": "Musiri – Thuraiyur (via Thathaiyangarpet)",
+      "originStopId": "stop-musiri",
+      "destinationStopId": "stop-thuraiyur",
+      "stops": [
+        {
+          "stopId": "stop-musiri",
+          "order": 0,
+          "distanceFromStartKm": 0,
+          "scheduledOffsetMin": 0
+        },
+        {
+          "stopId": "stop-jambunathapuram",
+          "order": 1,
+          "distanceFromStartKm": 13,
+          "scheduledOffsetMin": 22
+        },
+        {
+          "stopId": "stop-thathaiyangarpet",
+          "order": 2,
+          "distanceFromStartKm": 26,
+          "scheduledOffsetMin": 44
+        },
+        {
+          "stopId": "stop-pulivalam",
+          "order": 3,
+          "distanceFromStartKm": 49,
+          "scheduledOffsetMin": 76
+        },
+        {
+          "stopId": "stop-thuraiyur",
+          "order": 4,
+          "distanceFromStartKm": 64,
+          "scheduledOffsetMin": 98
+        }
+      ],
+      "totalDistanceKm": 64,
+      "estimatedDurationMin": 98,
+      "frequencyMin": 60,
+      "firstDeparture": "06:30",
+      "lastDeparture": "19:30",
+      "busType": "Ordinary",
+      "popular": false,
+      "fareBaseInr": 10,
+      "active": true
+    }
+  ],
+  "buses": [
+    {
+      "id": "bus-101-a",
+      "registrationNumber": "TN 45 N 2418",
+      "serviceName": "101 Musiri Rural Express",
+      "routeId": "route-101",
+      "driverId": "driver-1",
+      "capacity": 52,
+      "busType": "Rural Express",
+      "status": "active"
+    },
+    {
+      "id": "bus-101-b",
+      "registrationNumber": "TN 45 N 2422",
+      "serviceName": "101 Musiri Next Service",
+      "routeId": "route-101",
+      "driverId": null,
+      "capacity": 52,
+      "busType": "Rural Express",
+      "status": "idle"
+    },
+    {
+      "id": "bus-42a-1",
+      "registrationNumber": "TN 45 N 1804",
+      "serviceName": "42A Thuvakudi Shuttle",
+      "routeId": "route-42a",
+      "driverId": "driver-2",
+      "capacity": 46,
+      "busType": "Town",
+      "status": "active"
+    },
+    {
+      "id": "bus-208-1",
+      "registrationNumber": "TN 45 N 3109",
+      "serviceName": "208 Thuraiyur Express",
+      "routeId": "route-208",
+      "driverId": "driver-3",
+      "capacity": 54,
+      "busType": "Limited Stop",
+      "status": "active"
+    },
+    {
+      "id": "bus-68-1",
+      "registrationNumber": "TN 45 N 1455",
+      "serviceName": "68 Lalgudi Grama Vandi",
+      "routeId": "route-68",
+      "driverId": "driver-4",
+      "capacity": 44,
+      "busType": "Ordinary",
+      "status": "idle"
+    },
+    {
+      "id": "bus-305-1",
+      "registrationNumber": "TN 45 N 2980",
+      "serviceName": "305 Thottiyam River Line",
+      "routeId": "route-305",
+      "driverId": "driver-5",
+      "capacity": 50,
+      "busType": "Rural Express",
+      "status": "idle"
+    },
+    {
+      "id": "bus-1-1",
+      "registrationNumber": "TN 45 N 1102",
+      "serviceName": "1 Srirangam Town Bus",
+      "routeId": "route-1",
+      "driverId": "driver-8",
+      "capacity": 48,
+      "busType": "Town",
+      "status": "active"
+    },
+    {
+      "id": "bus-p1-1",
+      "registrationNumber": "TN 45 N 1215",
+      "serviceName": "P1 Panjappur – Airport Link",
+      "routeId": "route-p1",
+      "driverId": null,
+      "capacity": 46,
+      "busType": "Town",
+      "status": "idle"
+    },
+    {
+      "id": "bus-42b-1",
+      "registrationNumber": "TN 45 N 1829",
+      "serviceName": "42B Navalpattu Service",
+      "routeId": "route-42b",
+      "driverId": null,
+      "capacity": 46,
+      "busType": "Ordinary",
+      "status": "idle"
+    },
+    {
+      "id": "bus-212-1",
+      "registrationNumber": "TN 45 N 3314",
+      "serviceName": "212 Uppiliyapuram Express",
+      "routeId": "route-212",
+      "driverId": null,
+      "capacity": 52,
+      "busType": "Rural Express",
+      "status": "idle"
+    },
+    {
+      "id": "bus-68a-1",
+      "registrationNumber": "TN 45 N 1488",
+      "serviceName": "68A Siruganur – Lalgudi",
+      "routeId": "route-68a",
+      "driverId": null,
+      "capacity": 44,
+      "busType": "Ordinary",
+      "status": "idle"
+    },
+    {
+      "id": "bus-144-1",
+      "registrationNumber": "TN 45 N 2610",
+      "serviceName": "144 Kulithalai Express",
+      "routeId": "route-144",
+      "driverId": "driver-7",
+      "capacity": 52,
+      "busType": "Rural Express",
+      "status": "active"
+    },
+    {
+      "id": "bus-75-1",
+      "registrationNumber": "TN 45 N 3542",
+      "serviceName": "75 Manapparai – Thuvarankurichi",
+      "routeId": "route-75",
+      "driverId": "driver-6",
+      "capacity": 54,
+      "busType": "Limited Stop",
+      "status": "active"
+    },
+    {
+      "id": "bus-308-1",
+      "registrationNumber": "TN 45 N 2740",
+      "serviceName": "308 Musiri – Thuraiyur Link",
+      "routeId": "route-308",
+      "driverId": null,
+      "capacity": 46,
+      "busType": "Ordinary",
+      "status": "idle"
+    }
+  ],
+  "drivers": [
+    {
+      "id": "driver-1",
+      "employeeCode": "DRV-101",
+      "name": "Karthikeyan S.",
+      "phone": "98421 00112",
+      "assignedBusId": "bus-101-a",
+      "hasPasscode": false,
+      "active": true
+    },
+    {
+      "id": "driver-2",
+      "employeeCode": "DRV-102",
+      "name": "Murugesan P.",
+      "phone": "98421 00238",
+      "assignedBusId": "bus-42a-1",
+      "hasPasscode": false,
+      "active": true
+    },
+    {
+      "id": "driver-3",
+      "employeeCode": "DRV-103",
+      "name": "Selvaraj M.",
+      "phone": "98421 00349",
+      "assignedBusId": "bus-208-1",
+      "hasPasscode": false,
+      "active": true
+    },
+    {
+      "id": "driver-4",
+      "employeeCode": "DRV-104",
+      "name": "Lakshmi Narayanan R.",
+      "phone": "98421 00415",
+      "assignedBusId": "bus-68-1",
+      "hasPasscode": false,
+      "active": true
+    },
+    {
+      "id": "driver-5",
+      "employeeCode": "DRV-105",
+      "name": "Palanisamy V.",
+      "phone": "98421 00560",
+      "assignedBusId": "bus-305-1",
+      "hasPasscode": false,
+      "active": true
+    },
+    {
+      "id": "driver-6",
+      "employeeCode": "DRV-106",
+      "name": "Senthil Kumar T.",
+      "phone": "98421 00674",
+      "assignedBusId": "bus-75-1",
+      "hasPasscode": false,
+      "active": true
+    },
+    {
+      "id": "driver-7",
+      "employeeCode": "DRV-107",
+      "name": "Ramesh Babu K.",
+      "phone": "98421 00781",
+      "assignedBusId": "bus-144-1",
+      "hasPasscode": false,
+      "active": true
+    },
+    {
+      "id": "driver-8",
+      "employeeCode": "DRV-108",
+      "name": "Anbarasu N.",
+      "phone": "98421 00895",
+      "assignedBusId": "bus-1-1",
+      "hasPasscode": false,
+      "active": true
+    }
+  ],
+  "trips": [
+    {
+      "id": "trip-101-live",
+      "busId": "bus-101-a",
+      "routeId": "route-101",
+      "driverId": "driver-1",
+      "status": "live",
+      "departureTime": "12:41",
+      "arrivalTime": "13:59",
+      "delayMinutes": 0,
+      "currentLat": 10.8679488,
+      "currentLng": 78.7089748,
+      "heading": 9.295307928566615,
+      "speedKmh": 36,
+      "currentStopIndex": 2,
+      "routeProgress": 0.4380000000000002,
+      "gpsSource": "route_tracker",
+      "lastUpdated": 1797686322613,
+      "stopEvents": [
+        {
+          "stopId": "stop-trichy-central",
+          "stopName": "Trichy Central Bus Stand",
+          "order": 0,
+          "status": "passed",
+          "scheduledTime": "12:41",
+          "actualTime": "12:41",
+          "distanceFromStartKm": 0,
+          "lat": 10.7995,
+          "lng": 78.6889
+        },
+        {
+          "stopId": "stop-chatram",
+          "stopName": "Chatram Bus Stand",
+          "order": 1,
+          "status": "passed",
+          "scheduledTime": "12:53",
+          "actualTime": "12:53",
+          "distanceFromStartKm": 5,
+          "lat": 10.8314,
+          "lng": 78.6936
+        },
+        {
+          "stopId": "stop-thiruvanaikoil",
+          "stopName": "Thiruvanaikoil",
+          "order": 2,
+          "status": "passed",
+          "scheduledTime": "13:01",
+          "actualTime": "13:01",
+          "distanceFromStartKm": 8,
+          "lat": 10.8525,
+          "lng": 78.7064
+        },
+        {
+          "stopId": "stop-no1-tollgate",
+          "stopName": "No. 1 Tollgate",
+          "order": 3,
+          "status": "approaching",
+          "scheduledTime": "13:08",
+          "distanceFromStartKm": 11,
+          "lat": 10.8771,
+          "lng": 78.7105
+        },
+        {
+          "stopId": "stop-nochiayam",
+          "stopName": "Nochiayam",
+          "order": 4,
+          "status": "upcoming",
+          "scheduledTime": "13:18",
+          "distanceFromStartKm": 17,
+          "lat": 10.8748,
+          "lng": 78.6594
+        },
+        {
+          "stopId": "stop-gunaseelam",
+          "stopName": "Gunaseelam",
+          "order": 5,
+          "status": "upcoming",
+          "scheduledTime": "13:41",
+          "distanceFromStartKm": 33,
+          "lat": 10.9163,
+          "lng": 78.5284
+        },
+        {
+          "stopId": "stop-musiri",
+          "stopName": "Musiri",
+          "order": 6,
+          "status": "upcoming",
+          "scheduledTime": "13:59",
+          "distanceFromStartKm": 44,
+          "lat": 10.9504,
+          "lng": 78.4426
+        }
+      ],
+      "nextStopName": "No. 1 Tollgate",
+      "currentLocationLabel": "Between Thiruvanaikoil & No. 1 Tollgate",
+      "startedAt": 1797684437319,
+      "autoAdvance": true
+    },
+    {
+      "id": "trip-101-next",
+      "busId": "bus-101-b",
+      "routeId": "route-101",
+      "driverId": null,
+      "status": "scheduled",
+      "departureTime": "13:29",
+      "arrivalTime": "14:47",
+      "delayMinutes": 0,
+      "currentLat": 10.7995,
+      "currentLng": 78.6889,
+      "heading": 8.23413551773666,
+      "speedKmh": 0,
+      "currentStopIndex": 0,
+      "routeProgress": 0,
+      "gpsSource": "none",
+      "lastUpdated": 1797685037319,
+      "stopEvents": [
+        {
+          "stopId": "stop-trichy-central",
+          "stopName": "Trichy Central Bus Stand",
+          "order": 0,
+          "status": "upcoming",
+          "scheduledTime": "13:29",
+          "distanceFromStartKm": 0,
+          "lat": 10.7995,
+          "lng": 78.6889
+        },
+        {
+          "stopId": "stop-chatram",
+          "stopName": "Chatram Bus Stand",
+          "order": 1,
+          "status": "upcoming",
+          "scheduledTime": "13:41",
+          "distanceFromStartKm": 5,
+          "lat": 10.8314,
+          "lng": 78.6936
+        },
+        {
+          "stopId": "stop-thiruvanaikoil",
+          "stopName": "Thiruvanaikoil",
+          "order": 2,
+          "status": "upcoming",
+          "scheduledTime": "13:49",
+          "distanceFromStartKm": 8,
+          "lat": 10.8525,
+          "lng": 78.7064
+        },
+        {
+          "stopId": "stop-no1-tollgate",
+          "stopName": "No. 1 Tollgate",
+          "order": 3,
+          "status": "upcoming",
+          "scheduledTime": "13:56",
+          "distanceFromStartKm": 11,
+          "lat": 10.8771,
+          "lng": 78.7105
+        },
+        {
+          "stopId": "stop-nochiayam",
+          "stopName": "Nochiayam",
+          "order": 4,
+          "status": "upcoming",
+          "scheduledTime": "14:06",
+          "distanceFromStartKm": 17,
+          "lat": 10.8748,
+          "lng": 78.6594
+        },
+        {
+          "stopId": "stop-gunaseelam",
+          "stopName": "Gunaseelam",
+          "order": 5,
+          "status": "upcoming",
+          "scheduledTime": "14:29",
+          "distanceFromStartKm": 33,
+          "lat": 10.9163,
+          "lng": 78.5284
+        },
+        {
+          "stopId": "stop-musiri",
+          "stopName": "Musiri",
+          "order": 6,
+          "status": "upcoming",
+          "scheduledTime": "14:47",
+          "distanceFromStartKm": 44,
+          "lat": 10.9504,
+          "lng": 78.4426
+        }
+      ],
+      "nextStopName": "Chatram Bus Stand",
+      "currentLocationLabel": "Scheduled from Trichy Central Bus Stand",
+      "autoAdvance": false
+    },
+    {
+      "id": "trip-42a-live",
+      "busId": "bus-42a-1",
+      "routeId": "route-42a",
+      "driverId": "driver-2",
+      "status": "live",
+      "departureTime": "12:52",
+      "arrivalTime": "13:34",
+      "delayMinutes": 0,
+      "currentLat": 10.790578,
+      "currentLng": 78.7137628,
+      "heading": 82.88153697814789,
+      "speedKmh": 36,
+      "currentStopIndex": 2,
+      "routeProgress": 0.4140000000000002,
+      "gpsSource": "route_tracker",
+      "lastUpdated": 1797686322613,
+      "stopEvents": [
+        {
+          "stopId": "stop-trichy-central",
+          "stopName": "Trichy Central Bus Stand",
+          "order": 0,
+          "status": "passed",
+          "scheduledTime": "12:52",
+          "actualTime": "12:52",
+          "distanceFromStartKm": 0,
+          "lat": 10.7995,
+          "lng": 78.6889
+        },
+        {
+          "stopId": "stop-mannarpuram",
+          "stopName": "Mannarpuram",
+          "order": 1,
+          "status": "passed",
+          "scheduledTime": "12:58",
+          "actualTime": "12:58",
+          "distanceFromStartKm": 2,
+          "lat": 10.7906,
+          "lng": 78.6867
+        },
+        {
+          "stopId": "stop-tvs-tollgate",
+          "stopName": "TVS Tollgate",
+          "order": 2,
+          "status": "passed",
+          "scheduledTime": "13:02",
+          "actualTime": "13:02",
+          "distanceFromStartKm": 4,
+          "lat": 10.7884,
+          "lng": 78.696
+        },
+        {
+          "stopId": "stop-kattur",
+          "stopName": "Kattur",
+          "order": 3,
+          "status": "approaching",
+          "scheduledTime": "13:11",
+          "distanceFromStartKm": 9,
+          "lat": 10.7929,
+          "lng": 78.7327
+        },
+        {
+          "stopId": "stop-thiruverumbur",
+          "stopName": "Thiruverumbur",
+          "order": 4,
+          "status": "upcoming",
+          "scheduledTime": "13:19",
+          "distanceFromStartKm": 13,
+          "lat": 10.7885,
+          "lng": 78.7712
+        },
+        {
+          "stopId": "stop-bhel",
+          "stopName": "BHEL Township",
+          "order": 5,
+          "status": "upcoming",
+          "scheduledTime": "13:26",
+          "distanceFromStartKm": 17,
+          "lat": 10.7745,
+          "lng": 78.7955
+        },
+        {
+          "stopId": "stop-thuvakudi",
+          "stopName": "Thuvakudi",
+          "order": 6,
+          "status": "upcoming",
+          "scheduledTime": "13:34",
+          "distanceFromStartKm": 21,
+          "lat": 10.7611,
+          "lng": 78.8213
+        }
+      ],
+      "nextStopName": "Kattur",
+      "currentLocationLabel": "Between TVS Tollgate & Kattur",
+      "startedAt": 1797684437319,
+      "autoAdvance": true
+    },
+    {
+      "id": "trip-208-delayed",
+      "busId": "bus-208-1",
+      "routeId": "route-208",
+      "driverId": "driver-3",
+      "status": "delayed",
+      "departureTime": "12:35",
+      "arrivalTime": "14:09",
+      "delayMinutes": 8,
+      "currentLat": 10.9119468,
+      "currentLng": 78.711748,
+      "heading": 237.15062451555218,
+      "speedKmh": 24,
+      "currentStopIndex": 3,
+      "routeProgress": 0.6180000000000003,
+      "gpsSource": "route_tracker",
+      "lastUpdated": 1797686322613,
+      "stopEvents": [
+        {
+          "stopId": "stop-trichy-central",
+          "stopName": "Trichy Central Bus Stand",
+          "order": 0,
+          "status": "passed",
+          "scheduledTime": "12:35",
+          "actualTime": "12:43",
+          "distanceFromStartKm": 0,
+          "lat": 10.7995,
+          "lng": 78.6889
+        },
+        {
+          "stopId": "stop-chatram",
+          "stopName": "Chatram Bus Stand",
+          "order": 1,
+          "status": "passed",
+          "scheduledTime": "12:47",
+          "actualTime": "12:55",
+          "distanceFromStartKm": 5,
+          "lat": 10.8314,
+          "lng": 78.6936
+        },
+        {
+          "stopId": "stop-no1-tollgate",
+          "stopName": "No. 1 Tollgate",
+          "order": 2,
+          "status": "passed",
+          "scheduledTime": "12:59",
+          "actualTime": "13:07",
+          "distanceFromStartKm": 11,
+          "lat": 10.8771,
+          "lng": 78.7105
+        },
+        {
+          "stopId": "stop-samayapuram",
+          "stopName": "Samayapuram",
+          "order": 3,
+          "status": "passed",
+          "scheduledTime": "13:11",
+          "actualTime": "13:19",
+          "distanceFromStartKm": 18,
+          "lat": 10.9317,
+          "lng": 78.7429
+        },
+        {
+          "stopId": "stop-manachanallur",
+          "stopName": "Manachanallur",
+          "order": 4,
+          "status": "approaching",
+          "scheduledTime": "13:25",
+          "distanceFromStartKm": 28,
+          "lat": 10.9038,
+          "lng": 78.6989
+        },
+        {
+          "stopId": "stop-pulivalam",
+          "stopName": "Pulivalam",
+          "order": 5,
+          "status": "upcoming",
+          "scheduledTime": "13:43",
+          "distanceFromStartKm": 41,
+          "lat": 11.0154,
+          "lng": 78.6354
+        },
+        {
+          "stopId": "stop-thuraiyur",
+          "stopName": "Thuraiyur",
+          "order": 6,
+          "status": "upcoming",
+          "scheduledTime": "14:01",
+          "distanceFromStartKm": 54,
+          "lat": 11.1489,
+          "lng": 78.5964
+        }
+      ],
+      "nextStopName": "Manachanallur",
+      "currentLocationLabel": "Approaching Manachanallur",
+      "startedAt": 1797684437319,
+      "autoAdvance": true
+    },
+    {
+      "id": "trip-68-sched",
+      "busId": "bus-68-1",
+      "routeId": "route-68",
+      "driverId": "driver-4",
+      "status": "scheduled",
+      "departureTime": "13:25",
+      "arrivalTime": "14:49",
+      "delayMinutes": 0,
+      "currentLat": 10.7995,
+      "currentLng": 78.6889,
+      "heading": 8.23413551773666,
+      "speedKmh": 0,
+      "currentStopIndex": 0,
+      "routeProgress": 0,
+      "gpsSource": "none",
+      "lastUpdated": 1797685037319,
+      "stopEvents": [
+        {
+          "stopId": "stop-trichy-central",
+          "stopName": "Trichy Central Bus Stand",
+          "order": 0,
+          "status": "upcoming",
+          "scheduledTime": "13:25",
+          "distanceFromStartKm": 0,
+          "lat": 10.7995,
+          "lng": 78.6889
+        },
+        {
+          "stopId": "stop-chatram",
+          "stopName": "Chatram Bus Stand",
+          "order": 1,
+          "status": "upcoming",
+          "scheduledTime": "13:37",
+          "distanceFromStartKm": 5,
+          "lat": 10.8314,
+          "lng": 78.6936
+        },
+        {
+          "stopId": "stop-thiruvanaikoil",
+          "stopName": "Thiruvanaikoil",
+          "order": 2,
+          "status": "upcoming",
+          "scheduledTime": "13:45",
+          "distanceFromStartKm": 8,
+          "lat": 10.8525,
+          "lng": 78.7064
+        },
+        {
+          "stopId": "stop-kallanai",
+          "stopName": "Kallanai",
+          "order": 3,
+          "status": "upcoming",
+          "scheduledTime": "14:03",
+          "distanceFromStartKm": 19,
+          "lat": 10.83,
+          "lng": 78.81
+        },
+        {
+          "stopId": "stop-lalgudi",
+          "stopName": "Lalgudi",
+          "order": 4,
+          "status": "upcoming",
+          "scheduledTime": "14:23",
+          "distanceFromStartKm": 31,
+          "lat": 10.8758,
+          "lng": 78.8184
+        },
+        {
+          "stopId": "stop-poovalur",
+          "stopName": "Poovalur",
+          "order": 5,
+          "status": "upcoming",
+          "scheduledTime": "14:31",
+          "distanceFromStartKm": 35,
+          "lat": 10.8979,
+          "lng": 78.8332
+        },
+        {
+          "stopId": "stop-pullambadi",
+          "stopName": "Pullambadi",
+          "order": 6,
+          "status": "upcoming",
+          "scheduledTime": "14:49",
+          "distanceFromStartKm": 45,
+          "lat": 10.9411,
+          "lng": 78.9082
+        }
+      ],
+      "nextStopName": "Chatram Bus Stand",
+      "currentLocationLabel": "Scheduled from Trichy Central Bus Stand",
+      "autoAdvance": false
+    },
+    {
+      "id": "trip-305-sched",
+      "busId": "bus-305-1",
+      "routeId": "route-305",
+      "driverId": "driver-5",
+      "status": "scheduled",
+      "departureTime": "13:42",
+      "arrivalTime": "15:40",
+      "delayMinutes": 0,
+      "currentLat": 10.7995,
+      "currentLng": 78.6889,
+      "heading": 8.23413551773666,
+      "speedKmh": 0,
+      "currentStopIndex": 0,
+      "routeProgress": 0,
+      "gpsSource": "none",
+      "lastUpdated": 1797685037319,
+      "stopEvents": [
+        {
+          "stopId": "stop-trichy-central",
+          "stopName": "Trichy Central Bus Stand",
+          "order": 0,
+          "status": "upcoming",
+          "scheduledTime": "13:42",
+          "distanceFromStartKm": 0,
+          "lat": 10.7995,
+          "lng": 78.6889
+        },
+        {
+          "stopId": "stop-chatram",
+          "stopName": "Chatram Bus Stand",
+          "order": 1,
+          "status": "upcoming",
+          "scheduledTime": "13:54",
+          "distanceFromStartKm": 5,
+          "lat": 10.8314,
+          "lng": 78.6936
+        },
+        {
+          "stopId": "stop-no1-tollgate",
+          "stopName": "No. 1 Tollgate",
+          "order": 2,
+          "status": "upcoming",
+          "scheduledTime": "14:06",
+          "distanceFromStartKm": 11,
+          "lat": 10.8771,
+          "lng": 78.7105
+        },
+        {
+          "stopId": "stop-nochiayam",
+          "stopName": "Nochiayam",
+          "order": 3,
+          "status": "upcoming",
+          "scheduledTime": "14:17",
+          "distanceFromStartKm": 17,
+          "lat": 10.8748,
+          "lng": 78.6594
+        },
+        {
+          "stopId": "stop-gunaseelam",
+          "stopName": "Gunaseelam",
+          "order": 4,
+          "status": "upcoming",
+          "scheduledTime": "14:38",
+          "distanceFromStartKm": 33,
+          "lat": 10.9163,
+          "lng": 78.5284
+        },
+        {
+          "stopId": "stop-musiri",
+          "stopName": "Musiri",
+          "order": 5,
+          "status": "upcoming",
+          "scheduledTime": "14:54",
+          "distanceFromStartKm": 44,
+          "lat": 10.9504,
+          "lng": 78.4426
+        },
+        {
+          "stopId": "stop-thottiyam",
+          "stopName": "Thottiyam",
+          "order": 6,
+          "status": "upcoming",
+          "scheduledTime": "15:16",
+          "distanceFromStartKm": 59,
+          "lat": 10.9859,
+          "lng": 78.3484
+        },
+        {
+          "stopId": "stop-kattuputhur",
+          "stopName": "Kattuputhur",
+          "order": 7,
+          "status": "upcoming",
+          "scheduledTime": "15:40",
+          "distanceFromStartKm": 75,
+          "lat": 10.9937,
+          "lng": 78.2195
+        }
+      ],
+      "nextStopName": "Chatram Bus Stand",
+      "currentLocationLabel": "Scheduled from Trichy Central Bus Stand",
+      "autoAdvance": false
+    },
+    {
+      "id": "trip-1-live",
+      "busId": "bus-1-1",
+      "routeId": "route-1",
+      "driverId": "driver-8",
+      "status": "live",
+      "departureTime": "12:55",
+      "arrivalTime": "13:29",
+      "delayMinutes": 0,
+      "currentLat": 10.831106,
+      "currentLng": 78.686887,
+      "heading": 267.4481611573566,
+      "speedKmh": 36,
+      "currentStopIndex": 2,
+      "routeProgress": 0.4980000000000003,
+      "gpsSource": "route_tracker",
+      "lastUpdated": 1797686322613,
+      "stopEvents": [
+        {
+          "stopId": "stop-srirangam",
+          "stopName": "Srirangam",
+          "order": 0,
+          "status": "passed",
+          "scheduledTime": "12:55",
+          "actualTime": "12:55",
+          "distanceFromStartKm": 0,
+          "lat": 10.8586,
+          "lng": 78.6897
+        },
+        {
+          "stopId": "stop-thiruvanaikoil",
+          "stopName": "Thiruvanaikoil",
+          "order": 1,
+          "status": "passed",
+          "scheduledTime": "13:01",
+          "actualTime": "13:01",
+          "distanceFromStartKm": 2,
+          "lat": 10.8525,
+          "lng": 78.7064
+        },
+        {
+          "stopId": "stop-chatram",
+          "stopName": "Chatram Bus Stand",
+          "order": 2,
+          "status": "passed",
+          "scheduledTime": "13:09",
+          "actualTime": "13:09",
+          "distanceFromStartKm": 5,
+          "lat": 10.8314,
+          "lng": 78.6936
+        },
+        {
+          "stopId": "stop-woraiyur",
+          "stopName": "Woraiyur",
+          "order": 3,
+          "status": "approaching",
+          "scheduledTime": "13:15",
+          "distanceFromStartKm": 7,
+          "lat": 10.8308,
+          "lng": 78.6799
+        },
+        {
+          "stopId": "stop-thillai-nagar",
+          "stopName": "Thillai Nagar",
+          "order": 4,
+          "status": "upcoming",
+          "scheduledTime": "13:21",
+          "distanceFromStartKm": 9,
+          "lat": 10.8131,
+          "lng": 78.6764
+        },
+        {
+          "stopId": "stop-trichy-central",
+          "stopName": "Trichy Central Bus Stand",
+          "order": 5,
+          "status": "upcoming",
+          "scheduledTime": "13:29",
+          "distanceFromStartKm": 12,
+          "lat": 10.7995,
+          "lng": 78.6889
+        }
+      ],
+      "nextStopName": "Woraiyur",
+      "currentLocationLabel": "Between Chatram Bus Stand & Woraiyur",
+      "startedAt": 1797684437319,
+      "autoAdvance": true
+    },
+    {
+      "id": "trip-144-live",
+      "busId": "bus-144-1",
+      "routeId": "route-144",
+      "driverId": "driver-7",
+      "status": "live",
+      "departureTime": "12:45",
+      "arrivalTime": "14:03",
+      "delayMinutes": 0,
+      "currentLat": 10.859717,
+      "currentLng": 78.582091,
+      "heading": 304.9449294155685,
+      "speedKmh": 36,
+      "currentStopIndex": 2,
+      "routeProgress": 0.46200000000000024,
+      "gpsSource": "route_tracker",
+      "lastUpdated": 1797686322613,
+      "stopEvents": [
+        {
+          "stopId": "stop-trichy-central",
+          "stopName": "Trichy Central Bus Stand",
+          "order": 0,
+          "status": "passed",
+          "scheduledTime": "12:45",
+          "actualTime": "12:45",
+          "distanceFromStartKm": 0,
+          "lat": 10.7995,
+          "lng": 78.6889
+        },
+        {
+          "stopId": "stop-chatram",
+          "stopName": "Chatram Bus Stand",
+          "order": 1,
+          "status": "passed",
+          "scheduledTime": "12:58",
+          "actualTime": "12:58",
+          "distanceFromStartKm": 5,
+          "lat": 10.8314,
+          "lng": 78.6936
+        },
+        {
+          "stopId": "stop-jeeyapuram",
+          "stopName": "Jeeyapuram",
+          "order": 2,
+          "status": "passed",
+          "scheduledTime": "13:14",
+          "actualTime": "13:14",
+          "distanceFromStartKm": 15,
+          "lat": 10.844,
+          "lng": 78.605
+        },
+        {
+          "stopId": "stop-sirugamani",
+          "stopName": "Sirugamani",
+          "order": 3,
+          "status": "upcoming",
+          "scheduledTime": "13:27",
+          "distanceFromStartKm": 23,
+          "lat": 10.8947,
+          "lng": 78.5311
+        },
+        {
+          "stopId": "stop-pettaivaithalai",
+          "stopName": "Pettaivaithalai",
+          "order": 4,
+          "status": "upcoming",
+          "scheduledTime": "13:39",
+          "distanceFromStartKm": 31,
+          "lat": 10.8995,
+          "lng": 78.4929
+        },
+        {
+          "stopId": "stop-kulithalai",
+          "stopName": "Kulithalai",
+          "order": 5,
+          "status": "upcoming",
+          "scheduledTime": "14:03",
+          "distanceFromStartKm": 48,
+          "lat": 10.9373,
+          "lng": 78.4212
+        }
+      ],
+      "nextStopName": "Sirugamani",
+      "currentLocationLabel": "Between Jeeyapuram & Sirugamani",
+      "startedAt": 1797684437319,
+      "autoAdvance": true
+    },
+    {
+      "id": "trip-75-live",
+      "busId": "bus-75-1",
+      "routeId": "route-75",
+      "driverId": "driver-6",
+      "status": "live",
+      "departureTime": "12:39",
+      "arrivalTime": "14:31",
+      "delayMinutes": 0,
+      "currentLat": 10.607132,
+      "currentLng": 78.42458099999999,
+      "heading": 244.64963492651498,
+      "speedKmh": 36,
+      "currentStopIndex": 2,
+      "routeProgress": 0.4020000000000002,
+      "gpsSource": "route_tracker",
+      "lastUpdated": 1797686322613,
+      "stopEvents": [
+        {
+          "stopId": "stop-trichy-central",
+          "stopName": "Trichy Central Bus Stand",
+          "order": 0,
+          "status": "passed",
+          "scheduledTime": "12:39",
+          "actualTime": "12:39",
+          "distanceFromStartKm": 0,
+          "lat": 10.7995,
+          "lng": 78.6889
+        },
+        {
+          "stopId": "stop-panjappur",
+          "stopName": "Panjappur",
+          "order": 1,
+          "status": "passed",
+          "scheduledTime": "12:53",
+          "actualTime": "12:53",
+          "distanceFromStartKm": 7,
+          "lat": 10.7505,
+          "lng": 78.6481
+        },
+        {
+          "stopId": "stop-manapparai",
+          "stopName": "Manapparai",
+          "order": 2,
+          "status": "current",
+          "scheduledTime": "13:35",
+          "actualTime": "13:35",
+          "distanceFromStartKm": 39,
+          "lat": 10.6077,
+          "lng": 78.4258
+        },
+        {
+          "stopId": "stop-vaiyampatti",
+          "stopName": "Vaiyampatti",
+          "order": 3,
+          "status": "upcoming",
+          "scheduledTime": "13:55",
+          "distanceFromStartKm": 52,
+          "lat": 10.5509,
+          "lng": 78.3039
+        },
+        {
+          "stopId": "stop-marungapuri",
+          "stopName": "Marungapuri",
+          "order": 4,
+          "status": "upcoming",
+          "scheduledTime": "14:17",
+          "distanceFromStartKm": 69,
+          "lat": 10.4363,
+          "lng": 78.4109
+        },
+        {
+          "stopId": "stop-thuvarankurichi",
+          "stopName": "Thuvarankurichi",
+          "order": 5,
+          "status": "upcoming",
+          "scheduledTime": "14:31",
+          "distanceFromStartKm": 79,
+          "lat": 10.3758,
+          "lng": 78.3872
+        }
+      ],
+      "nextStopName": "Vaiyampatti",
+      "currentLocationLabel": "At Manapparai",
+      "startedAt": 1797684437319,
+      "autoAdvance": true
+    },
+    {
+      "id": "trip-p1-sched",
+      "busId": "bus-p1-1",
+      "routeId": "route-p1",
+      "driverId": null,
+      "status": "scheduled",
+      "departureTime": "13:19",
+      "arrivalTime": "14:07",
+      "delayMinutes": 0,
+      "currentLat": 10.7505,
+      "currentLng": 78.6481,
+      "heading": 73.21314333284704,
+      "speedKmh": 0,
+      "currentStopIndex": 0,
+      "routeProgress": 0,
+      "gpsSource": "none",
+      "lastUpdated": 1797685037319,
+      "stopEvents": [
+        {
+          "stopId": "stop-panjappur",
+          "stopName": "Panjappur",
+          "order": 0,
+          "status": "upcoming",
+          "scheduledTime": "13:19",
+          "distanceFromStartKm": 0,
+          "lat": 10.7505,
+          "lng": 78.6481
+        },
+        {
+          "stopId": "stop-kk-nagar",
+          "stopName": "K.K. Nagar",
+          "order": 1,
+          "status": "upcoming",
+          "scheduledTime": "13:30",
+          "distanceFromStartKm": 5,
+          "lat": 10.7625,
+          "lng": 78.6886
+        },
+        {
+          "stopId": "stop-airport",
+          "stopName": "Trichy Airport",
+          "order": 2,
+          "status": "upcoming",
+          "scheduledTime": "13:38",
+          "distanceFromStartKm": 9,
+          "lat": 10.7656,
+          "lng": 78.715
+        },
+        {
+          "stopId": "stop-tvs-tollgate",
+          "stopName": "TVS Tollgate",
+          "order": 3,
+          "status": "upcoming",
+          "scheduledTime": "13:46",
+          "distanceFromStartKm": 13,
+          "lat": 10.7884,
+          "lng": 78.696
+        },
+        {
+          "stopId": "stop-mannarpuram",
+          "stopName": "Mannarpuram",
+          "order": 4,
+          "status": "upcoming",
+          "scheduledTime": "13:50",
+          "distanceFromStartKm": 14,
+          "lat": 10.7906,
+          "lng": 78.6867
+        },
+        {
+          "stopId": "stop-trichy-central",
+          "stopName": "Trichy Central Bus Stand",
+          "order": 5,
+          "status": "upcoming",
+          "scheduledTime": "13:55",
+          "distanceFromStartKm": 16,
+          "lat": 10.7995,
+          "lng": 78.6889
+        },
+        {
+          "stopId": "stop-chatram",
+          "stopName": "Chatram Bus Stand",
+          "order": 6,
+          "status": "upcoming",
+          "scheduledTime": "14:07",
+          "distanceFromStartKm": 20,
+          "lat": 10.8314,
+          "lng": 78.6936
+        }
+      ],
+      "nextStopName": "K.K. Nagar",
+      "currentLocationLabel": "Scheduled from Panjappur",
+      "autoAdvance": false
+    },
+    {
+      "id": "trip-42b-sched",
+      "busId": "bus-42b-1",
+      "routeId": "route-42b",
+      "driverId": null,
+      "status": "scheduled",
+      "departureTime": "13:23",
+      "arrivalTime": "14:13",
+      "delayMinutes": 0,
+      "currentLat": 10.7995,
+      "currentLng": 78.6889,
+      "heading": 147.85726376621818,
+      "speedKmh": 0,
+      "currentStopIndex": 0,
+      "routeProgress": 0,
+      "gpsSource": "none",
+      "lastUpdated": 1797685037319,
+      "stopEvents": [
+        {
+          "stopId": "stop-trichy-central",
+          "stopName": "Trichy Central Bus Stand",
+          "order": 0,
+          "status": "upcoming",
+          "scheduledTime": "13:23",
+          "distanceFromStartKm": 0,
+          "lat": 10.7995,
+          "lng": 78.6889
+        },
+        {
+          "stopId": "stop-tvs-tollgate",
+          "stopName": "TVS Tollgate",
+          "order": 1,
+          "status": "upcoming",
+          "scheduledTime": "13:33",
+          "distanceFromStartKm": 4,
+          "lat": 10.7884,
+          "lng": 78.696
+        },
+        {
+          "stopId": "stop-kattur",
+          "stopName": "Kattur",
+          "order": 2,
+          "status": "upcoming",
+          "scheduledTime": "13:43",
+          "distanceFromStartKm": 9,
+          "lat": 10.7929,
+          "lng": 78.7327
+        },
+        {
+          "stopId": "stop-thiruverumbur",
+          "stopName": "Thiruverumbur",
+          "order": 3,
+          "status": "upcoming",
+          "scheduledTime": "13:51",
+          "distanceFromStartKm": 13,
+          "lat": 10.7885,
+          "lng": 78.7712
+        },
+        {
+          "stopId": "stop-navalpattu",
+          "stopName": "Navalpattu",
+          "order": 4,
+          "status": "upcoming",
+          "scheduledTime": "14:01",
+          "distanceFromStartKm": 18,
+          "lat": 10.7518,
+          "lng": 78.7654
+        },
+        {
+          "stopId": "stop-thuvakudi",
+          "stopName": "Thuvakudi",
+          "order": 5,
+          "status": "upcoming",
+          "scheduledTime": "14:13",
+          "distanceFromStartKm": 25,
+          "lat": 10.7611,
+          "lng": 78.8213
+        }
+      ],
+      "nextStopName": "TVS Tollgate",
+      "currentLocationLabel": "Scheduled from Trichy Central Bus Stand",
+      "autoAdvance": false
+    },
+    {
+      "id": "trip-68a-sched",
+      "busId": "bus-68a-1",
+      "routeId": "route-68a",
+      "driverId": null,
+      "status": "scheduled",
+      "departureTime": "13:37",
+      "arrivalTime": "15:12",
+      "delayMinutes": 0,
+      "currentLat": 10.7995,
+      "currentLng": 78.6889,
+      "heading": 8.23413551773666,
+      "speedKmh": 0,
+      "currentStopIndex": 0,
+      "routeProgress": 0,
+      "gpsSource": "none",
+      "lastUpdated": 1797685037319,
+      "stopEvents": [
+        {
+          "stopId": "stop-trichy-central",
+          "stopName": "Trichy Central Bus Stand",
+          "order": 0,
+          "status": "upcoming",
+          "scheduledTime": "13:37",
+          "distanceFromStartKm": 0,
+          "lat": 10.7995,
+          "lng": 78.6889
+        },
+        {
+          "stopId": "stop-chatram",
+          "stopName": "Chatram Bus Stand",
+          "order": 1,
+          "status": "upcoming",
+          "scheduledTime": "13:49",
+          "distanceFromStartKm": 5,
+          "lat": 10.8314,
+          "lng": 78.6936
+        },
+        {
+          "stopId": "stop-no1-tollgate",
+          "stopName": "No. 1 Tollgate",
+          "order": 2,
+          "status": "upcoming",
+          "scheduledTime": "14:01",
+          "distanceFromStartKm": 11,
+          "lat": 10.8771,
+          "lng": 78.7105
+        },
+        {
+          "stopId": "stop-irungalur",
+          "stopName": "Irungalur",
+          "order": 3,
+          "status": "upcoming",
+          "scheduledTime": "14:15",
+          "distanceFromStartKm": 20,
+          "lat": 10.943,
+          "lng": 78.7617
+        },
+        {
+          "stopId": "stop-siruganur",
+          "stopName": "Siruganur",
+          "order": 4,
+          "status": "upcoming",
+          "scheduledTime": "14:29",
+          "distanceFromStartKm": 29,
+          "lat": 11.0147,
+          "lng": 78.7931
+        },
+        {
+          "stopId": "stop-pullambadi",
+          "stopName": "Pullambadi",
+          "order": 5,
+          "status": "upcoming",
+          "scheduledTime": "14:51",
+          "distanceFromStartKm": 44,
+          "lat": 10.9411,
+          "lng": 78.9082
+        },
+        {
+          "stopId": "stop-lalgudi",
+          "stopName": "Lalgudi",
+          "order": 6,
+          "status": "upcoming",
+          "scheduledTime": "15:12",
+          "distanceFromStartKm": 58,
+          "lat": 10.8758,
+          "lng": 78.8184
+        }
+      ],
+      "nextStopName": "Chatram Bus Stand",
+      "currentLocationLabel": "Scheduled from Trichy Central Bus Stand",
+      "autoAdvance": false
+    },
+    {
+      "id": "trip-212-sched",
+      "busId": "bus-212-1",
+      "routeId": "route-212",
+      "driverId": null,
+      "status": "scheduled",
+      "departureTime": "13:35",
+      "arrivalTime": "15:27",
+      "delayMinutes": 0,
+      "currentLat": 10.7995,
+      "currentLng": 78.6889,
+      "heading": 8.23413551773666,
+      "speedKmh": 0,
+      "currentStopIndex": 0,
+      "routeProgress": 0,
+      "gpsSource": "none",
+      "lastUpdated": 1797685037319,
+      "stopEvents": [
+        {
+          "stopId": "stop-trichy-central",
+          "stopName": "Trichy Central Bus Stand",
+          "order": 0,
+          "status": "upcoming",
+          "scheduledTime": "13:35",
+          "distanceFromStartKm": 0,
+          "lat": 10.7995,
+          "lng": 78.6889
+        },
+        {
+          "stopId": "stop-chatram",
+          "stopName": "Chatram Bus Stand",
+          "order": 1,
+          "status": "upcoming",
+          "scheduledTime": "13:47",
+          "distanceFromStartKm": 5,
+          "lat": 10.8314,
+          "lng": 78.6936
+        },
+        {
+          "stopId": "stop-no1-tollgate",
+          "stopName": "No. 1 Tollgate",
+          "order": 2,
+          "status": "upcoming",
+          "scheduledTime": "13:59",
+          "distanceFromStartKm": 11,
+          "lat": 10.8771,
+          "lng": 78.7105
+        },
+        {
+          "stopId": "stop-samayapuram",
+          "stopName": "Samayapuram",
+          "order": 3,
+          "status": "upcoming",
+          "scheduledTime": "14:10",
+          "distanceFromStartKm": 18,
+          "lat": 10.9317,
+          "lng": 78.7429
+        },
+        {
+          "stopId": "stop-manachanallur",
+          "stopName": "Manachanallur",
+          "order": 4,
+          "status": "upcoming",
+          "scheduledTime": "14:24",
+          "distanceFromStartKm": 28,
+          "lat": 10.9038,
+          "lng": 78.6989
+        },
+        {
+          "stopId": "stop-pulivalam",
+          "stopName": "Pulivalam",
+          "order": 5,
+          "status": "upcoming",
+          "scheduledTime": "14:42",
+          "distanceFromStartKm": 41,
+          "lat": 11.0154,
+          "lng": 78.6354
+        },
+        {
+          "stopId": "stop-thuraiyur",
+          "stopName": "Thuraiyur",
+          "order": 6,
+          "status": "upcoming",
+          "scheduledTime": "15:00",
+          "distanceFromStartKm": 54,
+          "lat": 11.1489,
+          "lng": 78.5964
+        },
+        {
+          "stopId": "stop-uppiliyapuram",
+          "stopName": "Uppiliyapuram",
+          "order": 7,
+          "status": "upcoming",
+          "scheduledTime": "15:27",
+          "distanceFromStartKm": 72,
+          "lat": 11.2635,
+          "lng": 78.5139
+        }
+      ],
+      "nextStopName": "Chatram Bus Stand",
+      "currentLocationLabel": "Scheduled from Trichy Central Bus Stand",
+      "autoAdvance": false
+    },
+    {
+      "id": "trip-308-sched",
+      "busId": "bus-308-1",
+      "routeId": "route-308",
+      "driverId": null,
+      "status": "scheduled",
+      "departureTime": "13:47",
+      "arrivalTime": "15:25",
+      "delayMinutes": 0,
+      "currentLat": 10.9504,
+      "currentLng": 78.4426,
+      "heading": 34.054720955610605,
+      "speedKmh": 0,
+      "currentStopIndex": 0,
+      "routeProgress": 0,
+      "gpsSource": "none",
+      "lastUpdated": 1797685037319,
+      "stopEvents": [
+        {
+          "stopId": "stop-musiri",
+          "stopName": "Musiri",
+          "order": 0,
+          "status": "upcoming",
+          "scheduledTime": "13:47",
+          "distanceFromStartKm": 0,
+          "lat": 10.9504,
+          "lng": 78.4426
+        },
+        {
+          "stopId": "stop-jambunathapuram",
+          "stopName": "Jambunathapuram",
+          "order": 1,
+          "status": "upcoming",
+          "scheduledTime": "14:09",
+          "distanceFromStartKm": 13,
+          "lat": 11.0397,
+          "lng": 78.5041
+        },
+        {
+          "stopId": "stop-thathaiyangarpet",
+          "stopName": "Thathaiyangarpet",
+          "order": 2,
+          "status": "upcoming",
+          "scheduledTime": "14:31",
+          "distanceFromStartKm": 26,
+          "lat": 11.1378,
+          "lng": 78.4573
+        },
+        {
+          "stopId": "stop-pulivalam",
+          "stopName": "Pulivalam",
+          "order": 3,
+          "status": "upcoming",
+          "scheduledTime": "15:03",
+          "distanceFromStartKm": 49,
+          "lat": 11.0154,
+          "lng": 78.6354
+        },
+        {
+          "stopId": "stop-thuraiyur",
+          "stopName": "Thuraiyur",
+          "order": 4,
+          "status": "upcoming",
+          "scheduledTime": "15:25",
+          "distanceFromStartKm": 64,
+          "lat": 11.1489,
+          "lng": 78.5964
+        }
+      ],
+      "nextStopName": "Jambunathapuram",
+      "currentLocationLabel": "Scheduled from Musiri",
+      "autoAdvance": false
+    }
+  ],
+  "alerts": [
+    {
+      "id": "alert-1",
+      "title": "Minor delay near Samayapuram",
+      "message": "Bus 208 (Thuraiyur Express) is running about 8 minutes late due to temple road traffic.",
+      "severity": "delay",
+      "routeId": "route-208",
+      "active": true,
+      "createdAt": 1797661435819
+    },
+    {
+      "id": "alert-2",
+      "title": "Morning college shuttle active",
+      "message": "Extra stops are being served cleanly on Route 42A near NIT Trichy and BHEL Township.",
+      "severity": "info",
+      "routeId": "route-42a",
+      "active": true,
+      "createdAt": 1797657535819
+    }
+  ],
+  "adminCredential": null,
+  "driverCredentials": {},
+  "catalogVersion": 2
+}

@@ -1,0 +1,6 @@
+{
+  "name": "SMART TRACK",
+  "description": "Your Village. Your Bus. Your Time. Simple live bus tracking, FROM-TO journey planning, and stop-by-stop timelines for rural and regional passengers.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
