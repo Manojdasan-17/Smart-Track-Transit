@@ -33,7 +33,7 @@ jobs:
         run: npm ci --legacy-peer-deps
 
       - name: Build
-  run: npm run build -- --base=/Smart-Track-Transit/
+        run: npm run build -- --base=/Smart-Track-Transit/
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
